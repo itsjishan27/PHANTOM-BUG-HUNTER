@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HCO BUG HUNTER - Code by Azhar - HCO
+"""PHANTOM BUG HUNTER - Code by Jishan
 Authorized, low-impact web security assessment assistant.
 """
 import json, os, re, socket, ssl, time, webbrowser
@@ -8,14 +8,6 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
 
-VERSION = "1.0.1"
-YOUTUBE = "https://youtube.com/@hackers_colony_termux?si=gJjJ3pKGkPpk1Qkw"
-WORKDIR = Path.home() / ".hco_bug_hunter"
-REPORT_DIR = WORKDIR / "reports"
-RESET="\033[0m"; BOLD="\033[1m"; GREEN="\033[92m"; CYAN="\033[96m"
-YELLOW="\033[93m"; RED="\033[91m"; MAGENTA="\033[95m"; WHITE="\033[97m"; DIM="\033[2m"
-UA="HCO-Bug-Hunter/1.0 (authorized-security-assessment)"; TIMEOUT=8
-
 def c(t,col=WHITE,bold=False): return f"{BOLD if bold else ''}{col}{t}{RESET}"
 def clear(): os.system("clear" if os.name != "nt" else "cls")
 def ensure_dirs(): REPORT_DIR.mkdir(parents=True,exist_ok=True)
@@ -23,9 +15,9 @@ def ensure_dirs(): REPORT_DIR.mkdir(parents=True,exist_ok=True)
 def banner():
     print(c(r'''\
 ╔══════════════════════════════════════════╗
-║            HCO BUG HUNTER              ║
+║            PHANTOM BUG HUNTER              ║
 ║      Advanced Web Security Tool        ║
-║          Code by Azhar - HCO           ║
+║          Code by Jishan          ║
 ╚══════════════════════════════════════════╝
 '''.lstrip("\\"),GREEN,True))
     print(c(f"Version {VERSION} | Authorized Security Assessment\n",DIM))
@@ -36,14 +28,6 @@ def open_youtube():
     except Exception:
         try: return bool(webbrowser.open(YOUTUBE))
         except Exception: return False
-
-def lock_screen():
-    clear(); banner(); print(c("🔒 HCO BUG HUNTER",CYAN,True)); print(c("Please support Hackers Colony on YouTube.",WHITE)); print(c("Opening YouTube in:",YELLOW,True))
-    for n in range(9,0,-1): print(f"\r{c(f'              {n}...',GREEN,True)}",end="",flush=True); time.sleep(1)
-    print()
-    if open_youtube(): print(c("\n✓ YouTube launch request sent.",GREEN,True))
-    else: print(c("\n⚠ Could not open YouTube automatically.",YELLOW,True)); print(YOUTUBE)
-    print(c("\nReturn to Termux after visiting the channel.",CYAN)); input(c("Press ENTER to continue...",YELLOW,True))
 
 def normalize_target(raw):
     raw=raw.strip()
