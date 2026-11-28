@@ -2,7 +2,7 @@
 
 ### Advanced Web Security Assessment Tool for Termux & Linux
 
-**Code by Azhar - JISHAN*
+**Code by JISHAN - PHANTOM**
 
 PHANTOM BUG HUNTER is an educational and authorized web-security assessment tool designed to help security researchers, developers and bug-bounty hunters analyze websites they are explicitly allowed to test.
 
