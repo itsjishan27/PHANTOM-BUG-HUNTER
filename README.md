@@ -275,4 +275,3 @@ See the `LICENSE` file for the complete license text.
 
 ## ⭐ Stay Safe. Stay Ethical. Keep Learning.
 
-**Hackers Colony 🖤**
