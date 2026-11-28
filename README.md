@@ -1,10 +1,10 @@
-# 🛡️ HCO BUG HUNTER
+# 🛡️ PHANTOM BUG HUNTER
 
 ### Advanced Web Security Assessment Tool for Termux & Linux
 
-**Code by Azhar - HCO**
+**Code by Azhar - JISHAN*
 
-HCO BUG HUNTER is an educational and authorized web-security assessment tool designed to help security researchers, developers and bug-bounty hunters analyze websites they are explicitly allowed to test.
+PHANTOM BUG HUNTER is an educational and authorized web-security assessment tool designed to help security researchers, developers and bug-bounty hunters analyze websites they are explicitly allowed to test.
 
 The goal is simple:
 
@@ -129,7 +129,7 @@ After confirmation, the assessment begins.
 
 # 🔎 Assessment Workflow
 
-HCO BUG HUNTER follows a simple workflow:
+PHANTOM BUG HUNTER follows a simple workflow:
 
 ```text
 Target
@@ -202,7 +202,7 @@ A reward is **not guaranteed**. Payment depends on the individual bug-bounty pro
 
 # ⚠️ DISCLAIMER
 
-HCO BUG HUNTER is provided for **educational purposes, authorized security testing, defensive security research and legitimate bug-bounty programs**.
+PHANTOM BUG HUNTER is provided for **educational purposes, authorized security testing, defensive security research and legitimate bug-bounty programs**.
 
 You must have explicit permission to test the target system.
 
@@ -247,28 +247,10 @@ A result marked with high confidence is still not a substitute for professional 
 
 **Never submit an unverified finding to a website owner or bug-bounty program.**
 
----
 
-# 🌐 HCO Community
-
-Want to learn Ethical Hacking, Cybersecurity, Termux, Linux and AI?
-
-Join Hackers Colony:
-
-### Community Hub
-https://hcogroup.netlify.app/
-
-### YouTube
-https://youtube.com/@hackers_colony_termux?si=gJjJ3pKGkPpk1Qkw
-
----
-
-# ❤️ Support Hackers Colony
-
-If you find HCO BUG HUNTER useful:
+If you find PHANTOM BUG HUNTER useful:
 
 ⭐ Star the GitHub repository  
-📺 Subscribe to Hackers Colony Termux  
 👍 Like & Share the project  
 💬 Report bugs and suggest improvements
 
@@ -276,9 +258,9 @@ If you find HCO BUG HUNTER useful:
 
 # 👨‍💻 Credits
 
-**Code by Azhar - HCO**
+**Code by Jishan - PHANTOM**
 
-**HCO BUG HUNTER**  
+**PHANTOM BUG HUNTER**  
 Made for learning, authorized security testing and responsible cybersecurity research.
 
 ---
