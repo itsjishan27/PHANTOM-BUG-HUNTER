@@ -178,7 +178,7 @@ The Markdown report can be reviewed and edited before submitting a finding.
 
 # 💰 Bug Bounty Usage
 
-HCO BUG HUNTER can be used as part of an authorized bug-bounty workflow:
+PHANTOM BUG HUNTER can be used as part of an authorized bug-bounty workflow:
 
 ```text
 Authorized Target
