@@ -15,9 +15,9 @@ def ensure_dirs(): REPORT_DIR.mkdir(parents=True,exist_ok=True)
 def banner():
     print(c(r'''\
 ╔══════════════════════════════════════════╗
-║            PHANTOM BUG HUNTER              ║
-║      Advanced Web Security Tool        ║
-║          Code by Jishan          ║
+║            PHANTOM BUG HUNTER            ║
+║      Advanced Web Security Tool          ║
+║          Code by Jishan                  ║
 ╚══════════════════════════════════════════╝
 '''.lstrip("\\"),GREEN,True))
     print(c(f"Version {VERSION} | Authorized Security Assessment\n",DIM))
