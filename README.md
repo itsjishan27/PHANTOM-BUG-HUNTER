@@ -32,7 +32,6 @@ It focuses on useful security assessment data, evidence-based findings, confiden
 - 💾 JSON report generation
 - 🎨 Colorful Termux interface
 - 📁 Local report storage
-- ▶️ Hackers Colony YouTube support screen
 
 ---
 
@@ -90,7 +89,7 @@ git clone https://github.com/Hackerscolonyofficial/HCO-BUG-HUNTER.git
 ## Step 5 — Open the Tool Folder
 
 ```bash
-cd HCO-BUG-HUNTER
+PHANTOM BUG HUNTER
 ```
 
 ---
@@ -98,7 +97,7 @@ cd HCO-BUG-HUNTER
 ## Step 6 — Run the Tool
 
 ```bash
-python hco_bug_hunter.py
+python phantom_bug_hunter.py
 ```
 
 That's it. 🚀
@@ -107,7 +106,7 @@ That's it. 🚀
 
 # 🔥 How To Use
 
-When the tool starts, you will see the HCO BUG HUNTER interface.
+When the tool starts, you will see the PHANTOM BUG HUNTER interface.
 
 Choose:
 
